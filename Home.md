@@ -9,3 +9,7 @@ The purpose of this repository is to make the ABElectronics libraries more
 You use this library at your own risk. If it causes something to go wibbly, it's not my **OR** ABElectronics' fault!
 
 Enjoy!
+
+# Usage
+
+Switch to the `venv` branch to get the virtual environment friendly code.
